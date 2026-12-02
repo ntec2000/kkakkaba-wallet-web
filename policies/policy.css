@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;color:#122236;background:#f2f5f7}
+@media(prefers-color-scheme:dark){:root{color:#e7eef3;background:#0b1622}a{color:#5fd6cc}}
+main{max-width:760px;margin:auto;padding:28px 20px 60px}h1{font-size:26px;letter-spacing:-.03em}h2{font-size:17px;margin-top:28px}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #8aa1ad55;padding:8px;text-align:left;vertical-align:top}
+a{color:#075e5a}.note{margin-top:32px;font-size:13px;opacity:.75}.back{font-size:14px}
